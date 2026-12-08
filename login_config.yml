@@ -8,11 +8,11 @@ credentials:
       city: Mumbai
       area: Sector 128
       role: Admin
-      password:  # abc
+      password: $2a$12$dGqpUsVtjO62iEP2dhz7zeKlMi/FAurm3w0vtw87lcR7f1CVZUqNO # abc
 cookie:
   expiry_days: 1
-  key: a8f3d2e1b9c7f4a0e5d6c3b2a1f8e7d4c9b0a3f2e1d8c7b6a5f4e3d2c1b0a9
-  name: random_cookie_name
+  key: ZokyG1yWeIw7urpL5D6jPMZV_xpkt2RwQ6WKPDoPv34
+  name: mpis_auth_cookie
 preauthorized:
   emails:
   - lakkampallirohan@gmail.com
